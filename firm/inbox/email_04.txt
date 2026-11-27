@@ -1,0 +1,11 @@
+From: Samir Haddad <samir@brackenridgephysio.example>
+To: Tomás Lindqvist <tomas@harbourline.example>
+Date: Wednesday, January 14, 2026
+Subject: Invoice 40218
+
+Dear Tomás,
+
+I have received invoice 40218. It is higher than our usual monthly fee. Could you please explain what it covers and when it is due?
+
+Regards,
+Samir Haddad

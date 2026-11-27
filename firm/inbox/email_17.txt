@@ -1,0 +1,8 @@
+From: Alastair Rennie <alastair@kelpiemarine.example>
+To: hello@harbourline.example
+Date: Monday, February 2, 2026
+Subject: receipts
+
+When's the cutoff for receipts this month?
+
+A.

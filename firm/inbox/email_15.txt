@@ -1,0 +1,8 @@
+From: Marisol Duarte <marisol@larkspurcare.example>
+To: Hannah Kowalczyk <hannah@harbourline.example>
+Date: Wednesday, January 21, 2026
+Subject: Invoice went up?
+
+Hi Hannah, the January bookkeeping invoice is higher than usual. Did something change?
+
+Marisol

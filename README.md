@@ -18,6 +18,7 @@ A small, honest copy of how a Claude consultancy rolls Claude out at a company, 
 | `primer.md` | Plain words background on how a Claude rollout runs |
 | `firm/` | The made up firm's files (this folder goes to Google Drive) |
 | `answer_keys/` | Known correct answers, kept out of Drive |
+| `tools/` | Script that builds the spreadsheets and the variance answer key from the same numbers |
 | `claude/` | Project instructions and the two Skills |
 | `policy/` | One page use policy |
 | `workshop/` | Everything needed to run the 60 minute session |
@@ -35,7 +36,7 @@ A small, honest copy of how a Claude consultancy rolls Claude out at a company, 
 ## Status
 
 * [x] Milestone 0: primer and setup
-* [ ] Milestone 1: the made up firm
+* [x] Milestone 1: the made up firm
 * [ ] Milestone 2: the two workflows
 * [ ] Milestone 3: the use policy
 * [ ] Milestone 4: the workshop kit
