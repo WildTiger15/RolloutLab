@@ -39,6 +39,6 @@ A small, honest copy of how a Claude consultancy rolls Claude out at a company, 
 * [x] Milestone 1: the made up firm
 * [x] Milestone 2: the two workflows (built; quality check runs are yours to do)
 * [x] Milestone 3: the use policy
-* [ ] Milestone 4: the workshop kit
+* [x] Milestone 4: the workshop kit
 * [ ] Milestone 5: run the workshop
 * [ ] Milestone 6: results and handover
