@@ -52,7 +52,7 @@ Each workflow was run once per test case, in a new chat, with the same prompt wo
 ## 2. Workshop numbers (Milestone 6)
 
 <!-- AUTO START: written by results/analyze.py, do not edit by hand -->
-{Run `python3 results/analyze.py` after the workshop to fill this section.}
+No workshop data yet. Fill in `workshop/timing_sheet.xlsx` after the session and run `python3 results/analyze.py` again.
 <!-- AUTO END -->
 
 ## 3. What people said
