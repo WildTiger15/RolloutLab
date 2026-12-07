@@ -36,7 +36,8 @@ From `results/results.md`. Real data only; curly braces mean the session has not
 | Client reply | {M2} min | {C2} min | {} | {} |
 
 * People who took part: **{N}**
-* Quality check: memo named the right 3 changes in **{A} of 9** cases; replies had all key facts in **{F} of 20** and the right "needs a person" flag in **{G} of 20**.
+* Practice run before setup (Claude Code, scored by Claude, see results.md section 1a): memo named the right 3 changes in 9 of 9; replies had all key facts in 18 of 20, the right flag in 20 of 20, nothing wrong in 20 of 20.
+* Official quality check in the Claude Project: memo named the right 3 changes in **{A} of 9** cases; replies had all key facts in **{F} of 20** and the right "needs a person" flag in **{G} of 20**.
 
 ## Folder guide
 

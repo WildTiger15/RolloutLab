@@ -4,12 +4,15 @@ You do the clicking. This takes about 30 minutes. Menu names in Claude and Googl
 
 Skills, Projects and connectors depend on your Claude plan. Check that your plan includes them before the workshop.
 
-## 1. Put the firm's files in Google Drive
+## 1. Put the firm's files in Google Drive (already done)
 
-1. In Google Drive, make a folder called **Harbourline Accounting (practice lab)**.
-2. Upload everything inside `firm/` into it: `about_the_firm.md`, the `clients` folder and the `inbox` folder.
-3. **Do not upload `answer_keys/`.** If Claude could see the answers, the test would mean nothing.
-4. Turn the spreadsheets into Google Sheets so the connector can read them easily: open each `budget_vs_actual.xlsx` in Drive and choose File, then Save as Google Sheets. (Or, before uploading, turn on "Convert uploads" in Drive settings.) Delete the leftover `.xlsx` copies inside Drive so Claude finds only one version.
+This was done for you on December 7, 2026. Your Drive now has a folder called **Harbourline Accounting (practice lab)** with:
+
+* `about_the_firm` (a Google Doc),
+* `clients/`: 9 client folders, each with a profile, notes and a budget vs actual Google Sheet, with the client's name in each file name so search finds the right one,
+* `inbox/`: `email_01` to `email_20`.
+
+The answer keys are **not** in Drive, and must never be. If you ever rebuild the folder by hand, keep the same names and save the spreadsheets as Google Sheets.
 
 ## 2. Turn on Skills and upload the two skills
 
